@@ -18,3 +18,12 @@ let isloggedIn= false
 console.log(typeof null); //returns object
 
 
+const fruits=["apple","banana","orange"]
+let myObj={
+    name:"shivansh",
+    age: 21
+}
+const myfunction = function(){
+    console.log("hello hello");
+    
+}
