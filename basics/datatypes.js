@@ -27,3 +27,11 @@ const myfunction = function(){
     console.log("hello hello");
     
 }
+
+
+// ************* Stack and Heap *************
+
+// Stack (primitive)  Heap (Non-primitive)
+
+// stack copies to data for another var
+//Heap points to the same data original values changed
