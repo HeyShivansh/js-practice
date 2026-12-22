@@ -1,0 +1,44 @@
+JavaScript Excution Context
+    Global
+    function
+    eval
+
+Memory creation phase
+Execution phase
+
+
+1. Globl Excution -> this
+2. Memory Phase 
+    val1->undefined
+    val2->undefined
+    addnum->definition
+    result1 -> undefined
+    result2-> undefined
+
+3. Execution phase
+    val1->10
+    val2->5
+    addNum--->(creates another context)(new var environment + Execution thread)-->
+                memory phase 
+                    val1->undefined     
+                    val2->undefined 
+                    total->undefined
+                execution phase
+                num1->10
+                num2->5
+                total->15 and returned to Global
+                this context now deleted
+    result1->15
+    addnum-->
+                memory phase 
+                    val1->undefined     
+                    val2->undefined 
+                    total->undefined
+                execution phase
+                num1->10
+                num2->2
+                total->12 and returned to Global
+                this context now deleted
+    result2->12
+
+
