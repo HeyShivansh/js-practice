@@ -1,0 +1,93 @@
+document.getElementById('title')
+<h1 id=​"title" class=​"test heading" style=​"background-color:​ red;​ padding:​ 15px;​ border-radius:​ 15px;​">​DOM Learning on youtube​</h1>​
+document.getElementById('title').id
+'title'
+document.getElementById('title').class
+undefined
+document.getElementById('title').className
+'heading'
+document.getElementById('title').getAttribute
+ƒ getAttribute() { [native code] }
+document.getElementById('title').getAttribute(id)
+VM329:1 Uncaught ReferenceError: id is not defined
+    at <anonymous>:1:47
+document.getElementById('title').getAttribute('id')
+'title'
+document.getElementById('title').getAttribute('class')
+'heading'
+document.getElementById('title').setAttribute('class','test heading')
+undefined
+const title=document.getElementById('title')
+undefined
+title
+<h1 id=​"title" class=​"test heading" style=​"background-color:​ red;​ padding:​ 15px;​ border-radius:​ 15px;​">​DOM Learning on youtube​</h1>​
+title.style.backgroundColor='red'
+'red'
+title.style.padding="15px"
+'15px'
+title.style.bor ="15px"
+'15px'
+title.style.borderRa ="15px"
+'15px'
+title.style.borderRadius ="15px"
+'15px'
+title.text
+undefined
+title.textContent
+'DOM Learning on youtube'
+title.innerHTML
+'DOM Learning on youtube'
+title.innerText
+'
+
+
+
+
+
+
+
+title.innerText
+'DOM Learning on youtube'
+title.textContent
+'DOM Learning on youtube test text '
+title.innerHTML
+'DOM Learning on youtube <span style="display: none">test text</span> 
+
+
+
+
+const myul=document.querySelector('ul')
+undefined
+myul
+<ul>​…​</ul>​
+myul.querySelector('li')
+<li style=​"background-color:​ green;​ padding:​ 10px;​">​::marker​"consectetur"</li>​
+myul.querySelector('li')
+<li style=​"background-color:​ green;​ padding:​ 10px;​">​::marker​"consectetur"</li>​
+const turnGreen=myul.q
+undefined
+const turnGreen=myul.querySelector('li')
+undefined
+turn
+VM2271:1 Uncaught ReferenceError: turn is not defined
+    at <anonymous>:1:1
+turnGreen.style.backgroundColor='green'
+'green'
+turnGreen.style.padding='10px'
+'10px'
+
+
+
+document.querySelectorAll('li')
+NodeList(3) [li, li, li]
+const templilist=docume
+VM2697:1 Uncaught ReferenceError: docume is not defined
+    at <anonymous>:1:18
+const templilist=document.querySelectorAll('li')
+templilist
+NodeList(3) [li, li, li]
+templilist[0].style
+CSSStyleDeclaration {accentColor: '', additiveSymbols: '', alignContent: '', alignItems: '', alignSelf: '', …}
+templilist[0].style.color
+''
+templilist[0].style.color='red'
